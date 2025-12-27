@@ -40,6 +40,13 @@ public class App {
          * to ensure the merge result can fit in nums1.
          * 
          */
+        int[] nums1 = { 1, 2, 3, 0, 0, 0 };
+        int m = 3;
+        int[] nums2 = { 2, 5, 6 };
+        int n = 3;
         System.out.println("Hello, World!");
+        Solution solution = new Solution();
+        solution.merge(nums1, m, nums2, n);
+
     }
 }
